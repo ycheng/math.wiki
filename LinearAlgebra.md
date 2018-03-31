@@ -9,3 +9,11 @@ f(r~v) = rf(~v)
 W, read “V is isomorphic to W”, when such a map exists).
 
 * An automorphism is an isomorphism (function) space.
+* Theorem: Vector spaces are isomorphic if and only if they have the same dimension.
+* A function between vector spaces h: V ! W that preserves addition
+if ~v1;~v2 2 V then h(~v1 +~v2) = h(~v1) + h(~v2)
+and scalar multiplication
+if ~v 2 V and r 2 R then h(r  ~v) = r  h(~v)
+is a homomorphism or linear map.
+
+* ( isomorphisms are invertible homomorphisms)
