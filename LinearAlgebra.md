@@ -18,5 +18,8 @@ is a homomorphism or linear map.
 
 * ( isomorphisms are invertible homomorphisms)
 
+* The null space or kernel of a linear map h: V → W is the inverse image of 0W .
+N (h)=h−1(⃗0W)={⃗v∈V |h(⃗v)=⃗0W} The dimension of the null space is the map’s nullity.
+
 * eigenvalue can be 0, but engienvector can't be zero
 
