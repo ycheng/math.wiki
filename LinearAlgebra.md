@@ -17,3 +17,6 @@ if ~v 2 V and r 2 R then h(r  ~v) = r  h(~v)
 is a homomorphism or linear map.
 
 * ( isomorphisms are invertible homomorphisms)
+
+* eigenvalue can be 0, but engienvector can't be zero
+
